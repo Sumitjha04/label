@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Build & packaging outputs
+build/
+dist/
+*.spec.bak
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite & backup files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.olpbackup
+*.bak
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Exported output PDFs
+*.pdf

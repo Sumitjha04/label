@@ -1,0 +1,9 @@
+[project]
+name = "officelabel-pro"
+version = "1.0.0"
+description = "Professional Excel-to-Label Design & Printing Desktop Software"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
